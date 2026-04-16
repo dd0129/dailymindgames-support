@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Daily Mind Games Support</title>
+<style>
+  :root {
+    --bg: #0a0f17;
+    --card: rgba(20, 25, 36, 0.84);
+    --text: #edf2fb;
+    --muted: #a3aec4;
+    --accent: #f4c443;
+    --line: rgba(255, 255, 255, 0.08);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", sans-serif;
+    background:
+      radial-gradient(circle at top, rgba(244, 196, 67, 0.14), transparent 28%),
+      linear-gradient(180deg, #151b27 0%, var(--bg) 42%);
+    color: var(--text);
+    line-height: 1.7;
+  }
+  .wrap {
+    max-width: 820px;
+    margin: 0 auto;
+    padding: 48px 20px 72px;
+  }
+  .hero {
+    margin-bottom: 28px;
+  }
+  h1 {
+    margin: 0 0 10px;
+    font-size: 36px;
+    line-height: 1.08;
+    letter-spacing: -0.03em;
+  }
+  .subtitle {
+    margin: 0;
+    color: var(--muted);
+  }
+  .grid {
+    display: grid;
+    gap: 18px;
+  }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    padding: 22px 24px;
+    backdrop-filter: blur(16px);
+  }
+  h2 {
+    margin: 0 0 10px;
+    font-size: 20px;
+    color: var(--accent);
+  }
+  p, ul { margin: 0 0 12px; }
+  ul { padding-left: 20px; }
+  a { color: var(--accent); }
+  .footer {
+    margin-top: 28px;
+    color: var(--muted);
+    font-size: 14px;
+  }
+</style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="hero">
+      <h1>Daily Mind Games Support</h1>
+      <p class="subtitle">Quick help for the Apple Watch version of Daily Mind Games.</p>
+    </section>
+
+    <section class="grid">
+      <article class="card">
+        <h2>About the App</h2>
+        <p>Daily Mind Games is a watchOS-only puzzle collection with five distinct modes: Minesweeper, Sudoku, Lights Out, Memory, and 2048.</p>
+      </article>
+
+      <article class="card">
+        <h2>How It Works</h2>
+        <ul>
+          <li>Choose a puzzle from the home list.</li>
+          <li>Each game uses its own control style and board layout.</li>
+          <li>Progress and preferences are stored locally on device.</li>
+          <li>The app works fully offline.</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h2>Common Questions</h2>
+        <p><strong>Do I need internet to play?</strong><br>No. All game modes work offline.</p>
+        <p><strong>Is there an account or sync?</strong><br>No. The app does not use accounts or cloud sync.</p>
+        <p><strong>Where are settings and progress stored?</strong><br>They are stored locally on your device.</p>
+      </article>
+
+      <article class="card">
+        <h2>Contact</h2>
+        <p>If you need help, want to report a bug, or have product feedback, contact:</p>
+        <p><a href="mailto:dd0129@outlook.com">dd0129@outlook.com</a></p>
+      </article>
+
+      <article class="card">
+        <h2>Privacy</h2>
+        <p>Read the privacy policy here:</p>
+        <p><a href="../privacy/">Daily Mind Games Privacy Policy</a></p>
+      </article>
+    </section>
+
+    <p class="footer">© 2026 Hongdi Tang. All rights reserved.</p>
+  </main>
+</body>
+</html>
